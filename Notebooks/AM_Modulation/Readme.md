@@ -1,10 +1,8 @@
-
-
-
 # DSB-SC Modulation and Bandwidth Estimation
 
 This project implements a **Double Sideband Suppressed Carrier (DSB-SC) modulator** using a four-diode bridge circuit in LTspice.
 ![audio_message_plot](/plots/audio_bandwidth.png)
+
 ## Project Objectives
 
 - Generate an audio message signal from a WAV file.
@@ -38,4 +36,4 @@ The RF spectrum is centered around the carrier frequency, with upper and lower s
 
 ## Expected Outcome
 
-A simulated DSB-SC waveform and its corresponding frequency spectrum, with bandwidth estimates used to guide the design of the receiver bandpass filter.
+A simulated DSB-SC waveform and its corresponding frequency spectrum, with bandwidth estimates used to guide the design of the receiver lowpass filter.
