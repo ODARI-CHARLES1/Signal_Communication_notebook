@@ -1,12 +1,8 @@
-
-Library	
 NumPy	
 Matplotlib	
 SciPy	
 SymPy
-pathlib	
-os	
-warnings	
+pathlib			
 seaborn	
 plotly
 scienceplots
